@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080a0d">
+<meta name="description" content="Сардорбек Хомидов — frontend developer, web developer and AI enthusiast.">
+<title>Сардорбек Хомидов — Frontend Developer</title>
+<link rel="preconnect" href="https://images.unsplash.com"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#080a0d;--fg:#f0f2ed;--muted:#9ba39e;--lime:#c5ff6a;--line:rgba(240,242,237,.14);--mono:"DM Mono",monospace;--sans:Manrope,Arial,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--sans);overflow-x:hidden}a{color:inherit;text-decoration:none}button{font:inherit}
+body:after{content:"";position:fixed;inset:0;pointer-events:none;z-index:20;opacity:.12;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.16'/%3E%3C/svg%3E")}
+.wrap{width:min(1200px,calc(100% - 48px));margin:auto}.mono{font:11px var(--mono);letter-spacing:.13em;text-transform:uppercase;color:var(--lime)}
+header{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);position:relative;z-index:30}
+.logo{font:500 13px var(--mono);letter-spacing:.08em}.logo span{color:var(--lime)}nav{display:flex;gap:28px;color:#b1b8b2;font-size:12px}nav a{transition:.2s}nav a:hover{color:var(--lime)}.nav-cta{font:11px var(--mono);border:1px solid var(--line);border-radius:100px;padding:11px 15px}
+.hero{min-height:calc(100vh - 82px);display:flex;align-items:center;position:relative;padding:70px 0 110px}
+.hero-copy{position:relative;z-index:3;max-width:760px}.availability{display:inline-flex;align-items:center;gap:10px;padding:9px 13px;border:1px solid var(--line);border-radius:100px;color:#c5ccc5;font:10px var(--mono);letter-spacing:.08em}.pulse{width:7px;height:7px;background:var(--lime);border-radius:50%;box-shadow:0 0 14px var(--lime);animation:pulse 1.8s infinite}
+h1{font-size:clamp(64px,11vw,150px);line-height:.83;letter-spacing:-.095em;margin:34px 0 28px;font-weight:800}h1 .stroke{color:transparent;-webkit-text-stroke:1px rgba(240,242,237,.65)}.hero-desc{max-width:480px;color:var(--muted);font-size:15px;line-height:1.85}.actions{display:flex;gap:12px;margin-top:30px;flex-wrap:wrap}.button{padding:14px 19px;border-radius:4px;background:var(--lime);color:#10150a;font-weight:800;font-size:12px;display:inline-flex;gap:20px;align-items:center;transition:.25s}.button:hover{transform:translateY(-4px);box-shadow:0 12px 35px #c5ff6a22}.button.ghost{background:transparent;color:var(--fg);border:1px solid var(--line)}.button.ghost:hover{border-color:var(--lime);color:var(--lime)}
+.hero-stamp{position:absolute;right:3%;top:13%;font:10px var(--mono);color:#78817a;writing-mode:vertical-rl;letter-spacing:.18em}
+.hero-visual{position:absolute;right:2%;top:12%;width:43%;height:78%;pointer-events:none}.hero-photo{position:absolute;right:5%;top:8%;width:58%;height:78%;overflow:hidden;border-radius:46% 46% 8px 8px;transform:rotate(7deg);border:1px solid #ffffff24;box-shadow:0 35px 100px #000}.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:center 25%;filter:saturate(.82) contrast(1.04)}.hero-photo:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 35%,#080a0d 100%),linear-gradient(90deg,#c5ff6a20,transparent)}
+.float-card{position:absolute;z-index:2;background:#121712dd;border:1px solid #c5ff6a55;backdrop-filter:blur(14px);padding:15px 18px;font:10px var(--mono);color:#aab4a9;box-shadow:0 20px 50px #0008}.float-card strong{display:block;color:var(--lime);font-size:15px;margin-top:7px}.fc1{left:0;top:24%;transform:rotate(-7deg)}.fc2{right:0;bottom:10%;transform:rotate(5deg)}.scroll-cue{position:absolute;bottom:30px;left:0;color:#778078;font:10px var(--mono);letter-spacing:.15em}
+section{padding:125px 0;border-top:1px solid var(--line);position:relative}.section-top{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:58px}.section-title{font-size:clamp(42px,6vw,78px);letter-spacing:-.075em;line-height:.95;margin:15px 0 0}.section-note{max-width:320px;color:var(--muted);font-size:13px;line-height:1.8}
+.about-stage{height:660px;position:relative;display:grid;grid-template-columns:1fr 1fr;align-items:center}.about-text{max-width:490px;position:relative;z-index:2}.about-text h3{font-size:clamp(28px,4vw,48px);letter-spacing:-.06em;line-height:1.08;margin:0 0 20px}.about-text p{color:var(--muted);font-size:14px;line-height:1.9}.about-photo{position:absolute;width:34%;height:66%;right:10%;top:15%;overflow:hidden;border-radius:4px;box-shadow:0 35px 90px #0009;will-change:transform}.about-photo img{width:100%;height:100%;object-fit:cover;filter:grayscale(.45)}.about-photo.two{width:22%;height:43%;right:0;top:42%;z-index:2;border:8px solid var(--bg)}.about-photo.three{width:19%;height:31%;right:35%;top:0;z-index:3;border:7px solid var(--bg)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:20px}.stat{padding:25px 20px 25px 0}.stat strong{font-size:34px;letter-spacing:-.06em;color:var(--lime)}.stat span{display:block;color:var(--muted);font:10px var(--mono);margin-top:6px}
+.skills-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.skill{border:1px solid var(--line);min-height:145px;padding:21px;position:relative;overflow:hidden;transition:.3s;background:linear-gradient(135deg,#ffffff08,transparent)}.skill:hover{border-color:#c5ff6a88;transform:translateY(-6px)}.skill:after{content:"";position:absolute;width:80px;height:80px;border:1px solid #c5ff6a33;border-radius:50%;right:-30px;bottom:-38px;transition:.4s}.skill:hover:after{transform:scale(2)}.skill small{font:10px var(--mono);color:var(--lime)}.skill h3{font-size:18px;margin:18px 0 7px}.skill p{color:var(--muted);font-size:11px;line-height:1.6;margin:0}
+.gallery-intro{display:flex;justify-content:space-between;align-items:center;margin-bottom:28px}.gallery-intro p{color:var(--muted);font-size:12px}.gallery{height:780px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 50%,#c5ff6a0d,transparent 55%);border:1px solid var(--line)}
+.gallery-card{position:absolute;overflow:hidden;border:1px solid #ffffff26;box-shadow:0 25px 70px #0009;will-change:transform;transition:border-color .3s}.gallery-card img{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(.65);transition:transform .7s,filter .7s}.gallery-card:hover img{transform:scale(1.08);filter:saturate(1)}.g1{width:27%;height:38%;left:8%;top:10%;transform:rotate(-7deg)}.g2{width:25%;height:42%;right:9%;top:7%;transform:rotate(6deg)}.g3{width:22%;height:32%;left:24%;bottom:7%;transform:rotate(5deg)}.g4{width:25%;height:34%;right:23%;bottom:8%;transform:rotate(-6deg)}.gallery-center{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);text-align:center;z-index:3;pointer-events:none}.gallery-center strong{font-size:clamp(35px,5vw,68px);letter-spacing:-.08em;display:block;white-space:nowrap}.gallery-center span{font:10px var(--mono);color:var(--lime);letter-spacing:.16em}
+.project-list{display:grid;gap:0}.project-row{display:grid;grid-template-columns:70px 1fr 1fr 30px;align-items:center;gap:20px;padding:28px 0;border-top:1px solid var(--line);transition:.25s}.project-row:last-child{border-bottom:1px solid var(--line)}.project-row:hover{padding-left:12px;background:linear-gradient(90deg,#c5ff6a0b,transparent)}.project-num{font:11px var(--mono);color:var(--lime)}.project-row h3{font-size:clamp(18px,2.4vw,27px);letter-spacing:-.05em;margin:0}.project-row p{font-size:12px;color:var(--muted);line-height:1.7;margin:0}.project-arrow{font-size:20px;color:var(--lime)}
+.ai-feature{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}.ai-visual{height:440px;position:relative;overflow:hidden;background:radial-gradient(circle at 50% 50%,#c5ff6a1a,transparent 60%),#101510;border:1px solid var(--line)}.ai-orb{position:absolute;width:220px;height:220px;border-radius:50%;left:50%;top:50%;transform:translate(-50%,-50%);background:radial-gradient(circle at 35% 30%,#e5ffbd,#9cda4c 15%,#34502a 45%,#0b120c 72%);box-shadow:0 0 80px #c5ff6a22,inset -20px -20px 40px #000}.ai-orb:before,.ai-orb:after{content:"";position:absolute;inset:-35px;border:1px solid #c5ff6a66;border-radius:50%;transform:rotateX(70deg) rotateZ(25deg);animation:orbit 9s linear infinite}.ai-orb:after{inset:-65px;transform:rotateX(70deg) rotateZ(-25deg);border-color:#fff4;animation-direction:reverse}.ai-label{position:absolute;left:20px;bottom:20px;font:10px var(--mono);color:var(--lime)}.ai-copy h3{font-size:clamp(32px,4vw,54px);line-height:1;letter-spacing:-.07em;margin:15px 0 20px}.ai-copy p{font-size:13px;line-height:1.9;color:var(--muted)}.certs{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}.certs span{font:10px var(--mono);border:1px solid var(--line);padding:9px 11px;color:#d4dbd3}
+.timeline{display:grid;grid-template-columns:1fr 1fr;gap:50px}.timeline-item{border-top:1px solid var(--line);padding:22px 0}.timeline-item small{font:10px var(--mono);color:var(--lime)}.timeline-item h3{font-size:20px;margin:12px 0 8px}.timeline-item p{font-size:12px;color:var(--muted);line-height:1.8;margin:0}
+.contact-box{border:1px solid var(--line);padding:clamp(28px,6vw,70px);display:grid;grid-template-columns:1fr auto;align-items:end;gap:30px;background:radial-gradient(ellipse at 90% 20%,#c5ff6a12,transparent 45%)}.contact-box h2{font-size:clamp(48px,8vw,100px);letter-spacing:-.09em;line-height:.85;margin:18px 0}.contact-box p{color:var(--muted);font-size:13px;line-height:1.8;max-width:450px}.contact-links{display:grid;gap:10px;min-width:220px}.contact-links a{border-bottom:1px solid var(--line);padding:13px 0;display:flex;justify-content:space-between;font:11px var(--mono)}.contact-links a:hover{color:var(--lime)}
+footer{padding:28px 0 40px;display:flex;justify-content:space-between;color:#69736c;font:10px var(--mono);letter-spacing:.08em}
+.reveal{opacity:0;transform:translateY(35px);transition:opacity .8s,transform .8s}.reveal.in{opacity:1;transform:none}.cursor{width:18px;height:18px;border:1px solid var(--lime);border-radius:50%;position:fixed;left:0;top:0;z-index:50;pointer-events:none;mix-blend-mode:difference;transform:translate(-50%,-50%);transition:width .2s,height .2s}
+.progress{position:fixed;top:0;left:0;height:2px;background:var(--lime);width:0;z-index:60}
+@keyframes pulse{50%{opacity:.35;box-shadow:0 0 3px var(--lime)}}@keyframes orbit{to{transform:rotateX(70deg) rotateZ(385deg)}}
+@media(max-width:850px){nav{gap:14px}.hero-visual{opacity:.55;width:48%;right:-5%}.about-stage{height:auto;min-height:700px;display:block;padding-top:30px}.about-text{max-width:75%}.about-photo{top:48%;right:15%;width:43%;height:42%}.about-photo.two{right:0;top:61%;width:29%;height:27%}.about-photo.three{top:40%;right:48%;width:26%;height:24%}.skills-grid{grid-template-columns:repeat(2,1fr)}.ai-feature{gap:25px}.ai-visual{height:350px}.gallery{height:650px}}
+@media(max-width:600px){.wrap{width:calc(100% - 32px)}header{height:68px}nav{display:none}.nav-cta{font-size:9px}.hero{min-height:850px;align-items:flex-start;padding-top:80px}.hero-visual{top:auto;bottom:35px;right:0;width:85%;height:48%;opacity:.9}.hero-photo{width:58%;height:90%}.hero-stamp{top:20%;right:0}.hero-desc{font-size:13px;max-width:340px}h1{font-size:clamp(62px,16vw,100px)}section{padding:85px 0}.section-top{display:block;margin-bottom:38px}.section-note{margin-top:18px}.about-stage{min-height:760px}.about-text{max-width:100%}.about-photo{top:52%;right:12%;width:55%;height:35%}.about-photo.two{top:68%;width:34%;height:24%}.about-photo.three{top:48%;right:57%;width:30%;height:20%}.stats{grid-template-columns:1fr 1fr}.stat:last-child{display:none}.skills-grid{gap:8px}.skill{padding:16px;min-height:135px}.gallery{height:570px}.g1{width:43%;height:30%;left:4%;top:7%}.g2{width:42%;height:31%;right:3%;top:11%}.g3{width:39%;height:27%;left:7%;bottom:7%}.g4{width:40%;height:27%;right:5%;bottom:8%}.gallery-center strong{white-space:normal;font-size:40px}.gallery-center{width:85%}.project-row{grid-template-columns:30px 1fr 20px;gap:12px}.project-row p{grid-column:2;grid-row:2}.project-arrow{grid-column:3;grid-row:1}.ai-feature{grid-template-columns:1fr}.ai-visual{height:330px}.timeline{grid-template-columns:1fr;gap:0}.contact-box{grid-template-columns:1fr}.contact-links{min-width:0}footer{gap:15px;flex-direction:column}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="progress" id="progress"></div><div class="cursor" id="cursor"></div>
+<header class="wrap"><a class="logo" href="#top">SARDORBEK<span>.</span>DEV</a><nav><a href="#about">ABOUT</a><a href="#skills">SKILLS</a><a href="#work">WORK</a><a href="#ai">AI / CERTS</a></nav><a class="nav-cta" href="#contact">LET'S TALK ↗</a></header>
+<main id="top">
+<div class="wrap hero">
+ <div class="hero-copy">
+  <div class="availability"><i class="pulse"></i> OPEN TO INTERNSHIPS & JUNIOR ROLES</div>
+  <h1>Сардорбек<br><span class="stroke">Хомидов.</span></h1>
+  <p class="hero-desc">Начинающий Frontend Developer / HTML-верстальщик с дополнительными навыками в области искусственного интеллекта. Создаю адаптивные интерфейсы и изучаю новые технологии.</p>
+  <div class="actions"><a class="button" href="#work">ИЗУЧИТЬ ПРОЕКТЫ <span>↘</span></a><a class="button ghost" href="assets/Sardorbek_Homidov_CV.pdf" download>СКАЧАТЬ CV ↓</a><a class="button ghost" href="mailto:sardorbekhomidov54@gmail.com">СВЯЗАТЬСЯ ↗</a></div>
+ </div>
+ <div class="hero-stamp">CREATIVE DEVELOPER · MOSCOW · 2026</div>
+ <div class="hero-visual">
+  <div class="hero-photo"><img src="assets/sardorbek-portrait.jpg" alt="Рабочее пространство разработчика"></div>
+  <div class="float-card fc1">CURRENTLY LEARNING<strong>JAVASCRIPT / GULP</strong></div>
+  <div class="float-card fc2">BUILDING WITH<strong>CODE + AI ✳</strong></div>
+ </div>
+ <div class="scroll-cue">SCROLL TO EXPLORE ↓</div>
+</div>
+
+<section id="about"><div class="wrap">
+ <div class="section-top reveal"><div><div class="mono">01 — THE PERSON</div><h2 class="section-title">Не просто код.<br>Идеи в движении.</h2></div><p class="section-note">Люблю превращать идеи и макеты в понятные цифровые продукты. Постоянно учусь, экспериментирую и прокачиваю практические навыки.</p></div>
+ <div class="about-stage" id="aboutStage">
+  <div class="about-text reveal"><h3>Привет, я Сардорбек.<br>Рад знакомству<span style="color:var(--lime)">.</span></h3><p>Я студент 3 курса Колледжа связи №54 в Москве, специальность — информационные технологии (программирование). В разработку пришёл через интерес к созданию сайтов и решению логических задач.</p><p>Сейчас углубляю JavaScript, осваиваю Gulp и дополнительно развиваюсь в сфере ИИ. Ищу возможность расти в команде — на стажировке или junior-позиции.</p></div>
+  <div class="about-photo parallax" data-speed=".12"><img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=85" alt="Ноутбук и код"></div>
+  <div class="about-photo two parallax" data-speed="-.09"><img src="assets/sardorbek-event.jpg" alt="Сардорбек на IT-мероприятии"></div>
+  <div class="about-photo three parallax" data-speed=".18"><img src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?auto=format&fit=crop&w=600&q=85" alt="Командная работа"></div>
+ </div>
+ <div class="stats reveal"><div class="stat"><strong>03</strong><span>YEAR OF COLLEGE</span></div><div class="stat"><strong>04+</strong><span>PROJECTS & EXPERIMENTS</span></div><div class="stat"><strong>02</strong><span>AI CERTIFICATES</span></div></div>
+</div></section>
+
+<section id="skills"><div class="wrap"><div class="section-top reveal"><div><div class="mono">02 — MY TOOLKIT</div><h2 class="section-title">Инструменты<br>и навыки.</h2></div><p class="section-note">Мой текущий стек — база, которую я регулярно расширяю на практике.</p></div>
+<div class="skills-grid">
+ <article class="skill reveal"><small>01 / STRUCTURE</small><h3>HTML</h3><p>Семантическая вёрстка, SVG, основы Canvas.</p></article>
+ <article class="skill reveal"><small>02 / VISUALS</small><h3>CSS</h3><p>Flexbox, адаптив, анимации, БЭМ, Bootstrap.</p></article>
+ <article class="skill reveal"><small>03 / INTERACTION</small><h3>JavaScript</h3><p>Базовый ES6, DOM, jQuery — знаком.</p></article>
+ <article class="skill reveal"><small>04 / DATABASE</small><h3>SQL</h3><p>MySQL и SQLite в учебных проектах.</p></article>
+ <article class="skill reveal"><small>05 / WORKFLOW</small><h3>Git / GitHub</h3><p>Контроль версий и публикация проектов.</p></article>
+ <article class="skill reveal"><small>06 / DESIGN</small><h3>Figma</h3><p>Вёрстка интерфейсов по макетам.</p></article>
+ <article class="skill reveal"><small>07 / AUTOMATION</small><h3>Gulp</h3><p>Изучаю инструменты сборки frontend.</p></article>
+ <article class="skill reveal"><small>08 / AI TOOLS</small><h3>Generative AI</h3><p>Промпт-инжиниринг и ответственное использование ИИ.</p></article>
+</div></div></section>
+
+<section id="work"><div class="wrap"><div class="section-top reveal"><div><div class="mono">03 — SELECTED WORK</div><h2 class="section-title">Работы, практика<br>и эксперименты.</h2></div><p class="section-note">Прокрути галерею — изображения смещаются и меняют композицию вместе со скроллом. Здесь показаны визуальные материалы; добавь сюда скриншоты своих реальных проектов.</p></div>
+ <div class="gallery" id="gallery">
+  <div class="gallery-card g1" data-x="-95" data-y="90" data-r="-13"><img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80" alt="Рабочее место программиста" onerror="this.src='https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80'"></div>
+  <div class="gallery-card g2" data-x="110" data-y="75" data-r="12"><img src="https://images.unsplash.com/photo-1559028006-448665bd7c7f?auto=format&fit=crop&w=800&q=85" alt="Дизайн и разработка"></div>
+  <div class="gallery-card g3" data-x="-65" data-y="-85" data-r="10"><img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=85" alt="Аналитика и данные"></div>
+  <div class="gallery-card g4" data-x="90" data-y="-95" data-r="-11"><img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=800&q=85" alt="Технологии и цифровой мир"></div>
+  <div class="gallery-center"><span>SCROLL-DRIVEN GALLERY</span><strong>Ideas move<br>with you<span style="color:var(--lime)">.</span></strong></div>
+ </div>
+ <div style="height:34px"></div>
+ <div class="project-list">
+  <a class="project-row reveal" href="https://github.com/swweeddeexxeed" target="_blank" rel="noopener"><span class="project-num">01</span><h3>Сайт с подключением БД</h3><p>Учебная практика · HTML, CSS, MySQL. Свёрстаны страницы, подключена база данных и реализовано отображение информации.</p><span class="project-arrow">↗</span></a>
+  <a class="project-row reveal" href="https://github.com/swweeddeexxeed" target="_blank" rel="noopener"><span class="project-num">02</span><h3>Адаптивный лендинг</h3><p>Pet-проект по макету Figma · Flexbox, медиазапросы, оптимизация изображений и базовая анимация.</p><span class="project-arrow">↗</span></a>
+  <a class="project-row reveal" href="https://github.com/swweeddeexxeed" target="_blank" rel="noopener"><span class="project-num">03</span><h3>JavaScript-приложение</h3><p>Небольшое приложение с работой через DOM и простыми скриптами. Опубликовано на GitHub Pages.</p><span class="project-arrow">↗</span></a>
+  <a class="project-row reveal" href="https://t.me/SweddTJ_bot" target="_blank" rel="noopener"><span class="project-num">04</span><h3>Sahai_bot — AI Telegram bot</h3><p>Telegram-бот с интеграцией нескольких ИИ-моделей для помощи в решении задач, генерации ответов и продуктивности.</p><span class="project-arrow">↗</span></a>
+ </div>
+</div></section>
+
+<section id="ai"><div class="wrap"><div class="ai-feature">
+ <div class="ai-visual reveal"><div class="ai-orb"></div><div class="ai-label">EXPLORING THE AI FRONTIER / 2026</div></div>
+ <div class="ai-copy reveal"><div class="mono">04 — BEYOND FRONTEND</div><h3>Интересуюсь тем,<br>что будет дальше.</h3><p>Помимо веб-разработки, изучаю искусственный интеллект и практическое применение AI-инструментов. Создал Telegram-бота с интеграцией нескольких моделей и получил сертификаты Google и IBM.</p><div class="certs"><span>GOOGLE · AI ESSENTIALS</span><span>IBM · ENTERPRISE AI</span><span>PROMPT ENGINEERING</span></div><p><a href="https://www.credly.com/go/y1ozflfe" target="_blank" rel="noopener" style="color:var(--lime);border-bottom:1px solid">Посмотреть подтверждение сертификатов ↗</a></p></div>
+</div></div></section>
+
+<section id="education"><div class="wrap"><div class="section-top reveal"><div><div class="mono">05 — THE JOURNEY</div><h2 class="section-title">Образование<br>и достижения.</h2></div></div>
+<div class="timeline">
+ <article class="timeline-item reveal"><small>2023 — 2027 · MOSCOW</small><h3>Колледж связи №54</h3><p>Среднее профессиональное образование. Специальность «Информационные технологии (программирование)», 3 курс.</p></article>
+ <article class="timeline-item reveal"><small>ACHIEVEMENT</small><h3>Призёр по спортивному программированию</h3><p>Диплом в дисциплине «Алгоритмическое программирование» среди обучающихся образовательных организаций города Москвы.</p></article>
+ <article class="timeline-item reveal"><small>AUGUST 2026</small><h3>Google AI Essentials</h3><p>Серия из пяти курсов по основам ИИ, продуктивности, prompting и ответственному использованию AI.</p></article>
+ <article class="timeline-item reveal"><small>AUGUST 2026</small><h3>IBM SkillsBuild — Enterprise AI</h3><p>Сертификат Enterprise AI Business Solutions.</p></article>
+</div></div></section>
+
+<section id="contact"><div class="wrap"><div class="contact-box reveal"><div><div class="mono">06 — GET IN TOUCH</div><h2>Есть идея?<br><span style="color:var(--lime)">Напиши.</span></h2><p>Открыт к стажировке, junior-позициям и интересным проектам. Буду рад обсудить сотрудничество или просто познакомиться.</p><a class="button" href="mailto:sardorbekhomidov54@gmail.com">НАПИСАТЬ МНЕ ↗</a></div><div class="contact-links"><a href="mailto:sardorbekhomidov54@gmail.com"><span>EMAIL</span><span>↗</span></a><a href="https://github.com/swweeddeexxeed" target="_blank" rel="noopener"><span>GITHUB</span><span>↗</span></a><a href="https://t.me/SweddTJ_bot" target="_blank" rel="noopener"><span>TELEGRAM BOT</span><span>↗</span></a><a href="https://www.credly.com/go/y1ozflfe" target="_blank" rel="noopener"><span>CERTIFICATES</span><span>↗</span></a></div></div></div></section>
+</main>
+<footer class="wrap"><span>© 2026 SARDORBEK HOMIDOV</span><span>BUILT WITH CURIOSITY & CODE</span></footer>
+<script>
+const reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const cursor=document.getElementById('cursor');
+if(!reduce && matchMedia('(pointer:fine)').matches){window.addEventListener('pointermove',e=>{cursor.style.left=e.clientX+'px';cursor.style.top=e.clientY+'px'});document.querySelectorAll('a,button').forEach(el=>{el.addEventListener('mouseenter',()=>{cursor.style.width='42px';cursor.style.height='42px'});el.addEventListener('mouseleave',()=>{cursor.style.width='18px';cursor.style.height='18px'})})}else cursor.style.display='none';
+const progress=document.getElementById('progress');
+const gallery=document.getElementById('gallery');
+const cards=[...document.querySelectorAll('.gallery-card')];
+const parallax=[...document.querySelectorAll('.parallax')];
+let ticking=false;
+function updateScroll(){
+ const max=document.documentElement.scrollHeight-innerHeight;
+ progress.style.width=(max>0?scrollY/max*100:0)+'%';
+ if(!reduce){
+  const rect=gallery.getBoundingClientRect();
+  const vh=innerHeight;
+  const p=Math.max(0,Math.min(1,(vh-rect.top)/(vh+rect.height)));
+  cards.forEach((card,i)=>{
+   const x=Number(card.dataset.x),y=Number(card.dataset.y),r=Number(card.dataset.r);
+   const spread=(p-.5)*2;
+   const base=card.classList.contains('g1')?[-95,90,-13]:card.classList.contains('g2')?[110,75,12]:card.classList.contains('g3')?[-65,-85,10]:[90,-95,-11];
+   card.style.transform=`translate3d(${spread*x}px,${spread*y}px,0) rotate(${base[2]+spread*r}deg) scale(${1+Math.sin(p*Math.PI)*.06})`;
+  });
+  parallax.forEach(el=>{const r=el.parentElement.getBoundingClientRect();const delta=(r.top+ r.height/2-vh/2);const speed=Number(el.dataset.speed);el.style.transform=`translate3d(0,${-delta*speed}px,0)`});
+ }
+ ticking=false;
+}
+window.addEventListener('scroll',()=>{if(!ticking){requestAnimationFrame(updateScroll);ticking=true}},{passive:true});updateScroll();
+const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body></html>
